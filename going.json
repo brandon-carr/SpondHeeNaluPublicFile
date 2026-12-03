@@ -1,20 +1,7 @@
 {
-  "date": "2026-12-02",
-  "activity": "Winter weekday paddle",
-  "start_time": "2026-12-02T10:00:00",
-  "going_count": 12,
-  "going": [
-    "Brian Cassel - nov",
-    "Clare Waterloo",
-    "Ethan Thompson - nov",
-    "Gail Reinke - nov",
-    "Gary Serrano",
-    "Joaquin Hernandez - nov",
-    "John Kaplanis",
-    "Kelly Alpert - nov",
-    "Lisa Tarantino",
-    "Michele Dermer",
-    "Roberto Reichard",
-    "Toni Anderson"
-  ]
+  "date": "2026-12-03",
+  "activity": null,
+  "start_time": null,
+  "going_count": 0,
+  "going": []
 }
