@@ -1,7 +1,28 @@
 {
-  "date": "2026-12-11",
-  "activity": null,
-  "start_time": null,
-  "going_count": 0,
-  "going": []
+  "date": "2026-12-12",
+  "activity": "Winter weekend paddle",
+  "start_time": "2026-12-12T09:00:00",
+  "going_count": 20,
+  "going": [
+    "Amy Lockwood",
+    "Anne Ching",
+    "Brandon Carr",
+    "Clare Waterloo",
+    "Elaine Steinbrecher",
+    "Ethan Thompson - nov",
+    "Fred Andersen",
+    "Gail Reinke - nov",
+    "Gary Serrano",
+    "Isaac Benitez - nov",
+    "Kelly Alpert - nov",
+    "Lynn Curry",
+    "Mia Rocca",
+    "Nicole Sholly",
+    "Roberto Reichard",
+    "Steve Gies",
+    "Steve Herzog",
+    "Susie Abel",
+    "Toni Anderson",
+    "Walker Seligson - nov"
+  ]
 }
